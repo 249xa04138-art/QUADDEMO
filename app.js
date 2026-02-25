@@ -78,6 +78,113 @@ const notesDB = {
     ]
   },
 
+  // ── Study Plan: Day 1 ────────────────────────────────────
+  "physics|Newton's Laws – Conceptual Review": {
+    title: "Newton's Laws – Conceptual Review", subject: 'Physics', class: 'Class 11', chapter: 'Chapter 2 · Day 1',
+    sections: [
+      { heading: '📖 What to Focus Today', content: 'Today\'s goal is to <strong>build a rock-solid conceptual understanding</strong> of all three of Newton\'s Laws — no numericals yet. Understand the "why" before the "how".' },
+      {
+        heading: '⚖️ Newton\'s First Law — Law of Inertia', list: [
+          '<strong>Statement:</strong> An object at rest stays at rest, and an object in motion stays in motion at constant velocity, unless an unbalanced external force acts on it.',
+          '<strong>Inertia:</strong> The tendency of a body to resist a change in its state. Heavier objects have greater inertia.',
+          '<strong>Real-life examples:</strong> Passenger lurches forward when bus brakes suddenly (inertia of motion). Dust flies off a carpet when beaten (inertia of rest).',
+          '<strong>Key insight:</strong> No net force → No acceleration → Constant velocity (can be zero).'
+        ]
+      },
+      {
+        heading: '⚖️ Newton\'s Second Law — F = ma', list: [
+          '<strong>Statement:</strong> The net force on a body equals the rate of change of its momentum. For constant mass: F = ma.',
+          '<strong>Direction matters:</strong> Force and acceleration are both vectors — always in the same direction.',
+          '<strong>Net force:</strong> When multiple forces act, F in F=ma means the vector SUM of all forces.',
+          '<strong>Real-life example:</strong> Pushing a shopping cart — more force → more acceleration. Heavier cart → less acceleration for same force.'
+        ]
+      },
+      {
+        heading: '⚖️ Newton\'s Third Law — Action & Reaction', list: [
+          '<strong>Statement:</strong> For every action force, there is an equal and opposite reaction force.',
+          '<strong>Critical point:</strong> Action-reaction pairs act on DIFFERENT bodies — they never cancel each other.',
+          '<strong>Example 1:</strong> You push a wall (action) → wall pushes you back (reaction).',
+          '<strong>Example 2:</strong> Rocket expels gas downward (action) → gas pushes rocket upward (reaction).',
+          '<strong>Walking:</strong> Foot pushes ground backward → ground pushes foot forward.'
+        ]
+      },
+      {
+        heading: '🧠 Conceptual MCQ Practice', list: [
+          'Q: A body is moving at constant velocity. Is a force acting on it? → <strong>No net force.</strong> Forces may exist but they balance out.',
+          'Q: Can a body have momentum without a net force? → <strong>Yes.</strong> Constant velocity = constant momentum, zero net force.',
+          'Q: When a bat hits a ball, which force is greater — bat on ball or ball on bat? → <strong>Equal</strong> (Newton\'s 3rd Law).',
+          'Q: Why is it easier to stop a bicycle than a truck moving at the same speed? → Truck has greater <strong>inertia</strong> (more mass).'
+        ]
+      },
+      {
+        heading: '🎯 Exam Tips', tips: [
+          'Newton\'s 1st Law is a special case of the 2nd Law (F=0 → a=0).',
+          'In conceptual questions, always ask "what is the NET force?" not just "is there a force?"',
+          'Free Body Diagrams are mandatory in board exams — draw them for every problem.',
+          'CBSE frequently asks: "State Newton\'s 2nd Law and derive F=ma." — Practice this derivation.'
+        ]
+      }
+    ]
+  },
+
+  // ── Study Plan: Day 2 ────────────────────────────────────
+  "physics|Numericals – F=ma Problems": {
+    title: 'Numericals – F=ma Problems', subject: 'Physics', class: 'Class 11', chapter: 'Chapter 2 · Day 2',
+    sections: [
+      { heading: '📖 Today\'s Goal', content: 'Master the numerical application of <strong>F = ma</strong>. Work through these solved problems step-by-step. Always: identify knowns → write formula → substitute → solve → check units.' },
+      {
+        heading: '🔢 Essential Formulae', formulas: [
+          { expr: 'F = ma', desc: 'Net Force = mass × acceleration' },
+          { expr: 'a = (v − u) / t', desc: 'Acceleration from initial/final velocity and time' },
+          { expr: 'F = Δp / Δt', desc: 'Force = rate of change of momentum' },
+          { expr: 'p = mv', desc: 'Momentum = mass × velocity' },
+          { expr: 'W = mg', desc: 'Weight = mass × g (g = 9.8 m/s² ≈ 10 m/s²)' }
+        ]
+      },
+      {
+        heading: '💡 Solved Problem 1 — Basic F=ma', example: {
+          label: 'Easy · 2 Marks',
+          text: '<strong>Q:</strong> A car of mass 1200 kg accelerates from 0 to 72 km/h in 10 s. Find the net force.<br/><strong>Step 1:</strong> Convert speed: 72 km/h = 72×1000/3600 = <strong>20 m/s</strong><br/><strong>Step 2:</strong> a = (v−u)/t = (20−0)/10 = <strong>2 m/s²</strong><br/><strong>Step 3:</strong> F = ma = 1200 × 2 = <strong>2400 N</strong> ✅'
+        }
+      },
+      {
+        heading: '💡 Solved Problem 2 — Finding Mass', example: {
+          label: 'Medium · 2 Marks',
+          text: '<strong>Q:</strong> A force of 50 N produces an acceleration of 5 m/s² in a body. Find its mass and weight.<br/><strong>m = F/a</strong> = 50/5 = <strong>10 kg</strong><br/><strong>W = mg</strong> = 10 × 9.8 = <strong>98 N</strong> ✅'
+        }
+      },
+      {
+        heading: '💡 Solved Problem 3 — Two Forces', example: {
+          label: 'Medium · 3 Marks',
+          text: '<strong>Q:</strong> Two forces 30 N and 10 N act on a 4 kg body in opposite directions. Find acceleration.<br/><strong>Net F</strong> = 30 − 10 = <strong>20 N</strong> (in direction of 30 N)<br/><strong>a = F/m</strong> = 20/4 = <strong>5 m/s²</strong> ✅'
+        }
+      },
+      {
+        heading: '💡 Solved Problem 4 — Momentum & Impulse', example: {
+          label: 'Hard · 5 Marks',
+          text: '<strong>Q:</strong> A 0.15 kg cricket ball moving at 30 m/s is hit and returns at 40 m/s in 0.01 s. Find the force exerted by bat.<br/><strong>Δp</strong> = m(v₂ − v₁) = 0.15 × (40 − (−30)) = 0.15 × 70 = <strong>10.5 kg·m/s</strong><br/><strong>F = Δp/Δt</strong> = 10.5 / 0.01 = <strong>1050 N</strong> ✅<br/><em>Note: Taking return direction as positive, initial velocity is −30 m/s.</em>'
+        }
+      },
+      {
+        heading: '📝 Practice Problems (Try Yourself)', list: [
+          'A 5 kg block on a frictionless surface accelerates at 3 m/s². Find the applied force. [Ans: 15 N]',
+          'What force is needed to stop a 10 kg object moving at 20 m/s in 4 seconds? [Ans: 50 N]',
+          'A 60 kg person stands on a scale in a lift accelerating upward at 2 m/s². Find the reading. [Ans: 708 N]',
+          'Two objects of mass 2 kg and 3 kg are connected. A 10 N force acts on the system. Find acceleration and tension. [Ans: a = 2 m/s², T = 4 N]'
+        ]
+      },
+      {
+        heading: '🎯 Exam Tips', tips: [
+          'Always convert km/h → m/s (divide by 3.6) before substituting.',
+          'Sign convention: Choose positive direction first. Stick to it throughout the problem.',
+          'In "lift problems": Apparent weight = m(g+a) going up, m(g−a) going down.',
+          'If acceleration is not given, derive it using equations of motion (v=u+at) first.'
+        ]
+      }
+    ]
+  },
+
+
   'physics|Physical World & Measurement': {
     title: 'Physical World & Measurement', subject: 'Physics', class: 'Class 11', chapter: 'Chapter 1',
     sections: [
