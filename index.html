@@ -1,0 +1,745 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="EduBridge AI – India's most inclusive AI-powered learning platform for Class 9-12 and Engineering students." />
+  <title>EduBridge AI – Inclusive & Personalized Learning Platform</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Outfit:wght@400;600;700;800;900&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <div class="nav-logo">
+        <div class="logo-icon">
+          <svg viewBox="0 0 40 40" fill="none">
+            <circle cx="20" cy="20" r="20" fill="url(#lg1)" />
+            <path d="M10 25L20 13L30 25" stroke="white" stroke-width="2.5" stroke-linecap="round"
+              stroke-linejoin="round" />
+            <path d="M14 22L20 17L26 22" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+              opacity="0.7" />
+            <defs>
+              <linearGradient id="lg1" x1="0" y1="0" x2="40" y2="40">
+                <stop offset="0%" stop-color="#6366f1" />
+                <stop offset="100%" stop-color="#8b5cf6" />
+              </linearGradient>
+            </defs>
+          </svg>
+        </div>
+        <span class="logo-text">EduBridge <span class="logo-ai">AI</span></span>
+      </div>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#features">Features</a></li>
+        <li><a href="#subjects">Subjects</a></li>
+        <li><a href="#quiz-demo">Live Quiz</a></li>
+        <li><a href="#analytics">Analytics</a></li>
+        <li><a href="#languages">Languages</a></li>
+        <li><a href="#testimonials">Stories</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a href="#" class="btn-ghost">Log In</a>
+        <a href="#quiz-demo" class="btn-primary">Start Free</a>
+      </div>
+      <button class="hamburger" id="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <div class="hero-orb hero-orb-1"></div>
+      <div class="hero-orb hero-orb-2"></div>
+      <div class="hero-orb hero-orb-3"></div>
+      <div class="grid-overlay"></div>
+    </div>
+    <div class="container hero-content">
+      <div class="hero-badge"><span class="badge-dot"></span>🇮🇳 Built for India's 250M+ Students</div>
+      <h1 class="hero-title">The AI That<br /><span class="gradient-text">Teaches Like</span><br />Your Best Teacher
+      </h1>
+      <p class="hero-subtitle">Real syllabus. Real notes. Real AI explanations in <strong>Telugu, Hindi &
+          Tamil</strong>.<br />Personalized quizzes that measure what you actually know.</p>
+      <div class="hero-actions">
+        <a href="#quiz-demo" class="btn-cta"><svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+            <path d="M5 3l14 9-14 9V3z" fill="currentColor" />
+          </svg>Try a Live Quiz</a>
+        <a href="#features" class="btn-outline-hero">Explore Features <svg width="18" height="18" viewBox="0 0 24 24"
+            fill="none">
+            <path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+              stroke-linejoin="round" />
+          </svg></a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat-item"><span class="stat-num" data-target="250">0</span><span class="stat-suffix">M+</span><span
+            class="stat-label">Target Students</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat-item"><span class="stat-num" data-target="12">0</span><span class="stat-suffix"></span><span
+            class="stat-label">Subjects Covered</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat-item"><span class="stat-num" data-target="3">0</span><span class="stat-suffix"></span><span
+            class="stat-label">Indian Languages</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat-item"><span class="stat-num" data-target="98">0</span><span class="stat-suffix">%</span><span
+            class="stat-label">Syllabus Coverage</span></div>
+      </div>
+    </div>
+    <div class="hero-scroll-hint"><span>Scroll to explore</span>
+      <div class="scroll-arrow"></div>
+    </div>
+  </section>
+
+  <!-- PROBLEM BANNER -->
+  <section class="problem-banner">
+    <div class="container">
+      <p class="problem-label">The Problem We Solve</p>
+      <div class="problem-grid">
+        <div class="problem-card"><span class="problem-icon">🌐</span><span>Language barriers block comprehension</span>
+        </div>
+        <div class="problem-card"><span class="problem-icon">📏</span><span>One-size-fits-all learning fails
+            students</span></div>
+        <div class="problem-card"><span class="problem-icon">📊</span><span>No real performance feedback or
+            tracking</span></div>
+        <div class="problem-card"><span class="problem-icon">📚</span><span>Limited access to quality study notes</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="features" id="features">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">Core Features</div>
+        <h2 class="section-title">Everything a Student Needs,<br /><span class="gradient-text">Powered by AI</span></h2>
+        <p class="section-subtitle">From structured notes to real-time quiz evaluation — EduBridge AI handles it all,
+          intelligently.</p>
+      </div>
+      <div class="features-grid">
+        <div class="feature-card feature-card--large">
+          <div class="feature-icon-wrap" style="--icon-color:#6366f1"><svg width="28" height="28" viewBox="0 0 24 24"
+              fill="none">
+              <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" />
+            </svg></div>
+          <h3>AI Explanation Engine</h3>
+          <p>Get any topic explained in simple English, Telugu, Hindi, or Tamil at 3 difficulty levels: Beginner,
+            Intermediate, and Exam-focused.</p>
+          <div class="feature-tags"><span>🇮🇳 Telugu</span><span>🇮🇳 Hindi</span><span>🇮🇳 Tamil</span><span>3
+              Levels</span></div>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon-wrap" style="--icon-color:#10b981"><svg width="28" height="28" viewBox="0 0 24 24"
+              fill="none">
+              <path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z" stroke="currentColor" stroke-width="2" />
+              <polyline points="14,2 14,8 20,8" stroke="currentColor" stroke-width="2" />
+              <line x1="16" y1="13" x2="8" y2="13" stroke="currentColor" stroke-width="2" />
+            </svg></div>
+          <h3>Smart Notes Module</h3>
+          <p>AI-generated exam-oriented notes with formula boxes, definitions, bullet points. Download as PDF or upload
+            your own.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon-wrap" style="--icon-color:#f59e0b"><svg width="28" height="28" viewBox="0 0 24 24"
+              fill="none">
+              <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2" />
+              <polyline points="12,6 12,12 16,14" stroke="currentColor" stroke-width="2" />
+            </svg></div>
+          <h3>Timed Quizzes & Exams</h3>
+          <p>MCQs, numericals & short answers with live timer, instant scoring, correct answer explanations and
+            pass/fail results.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon-wrap" style="--icon-color:#ec4899"><svg width="28" height="28" viewBox="0 0 24 24"
+              fill="none">
+              <path d="M22 12h-4l-3 9L9 3l-3 9H2" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" />
+            </svg></div>
+          <h3>Performance Analytics</h3>
+          <p>Track strong and weak topics. Get AI suggestions like "Revise Laws of Motion – you scored 40% in
+            Numericals."</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon-wrap" style="--icon-color:#3b82f6"><svg width="28" height="28" viewBox="0 0 24 24"
+              fill="none">
+              <rect x="3" y="4" width="18" height="18" rx="2" stroke="currentColor" stroke-width="2" />
+              <line x1="16" y1="2" x2="16" y2="6" stroke="currentColor" stroke-width="2" />
+              <line x1="8" y1="2" x2="8" y2="6" stroke="currentColor" stroke-width="2" />
+              <line x1="3" y1="10" x2="21" y2="10" stroke="currentColor" stroke-width="2" />
+            </svg></div>
+          <h3>7/14-Day Study Plan</h3>
+          <p>AI builds a personalized study plan based on your quiz results — allocating topics, revisions, and test
+            days automatically.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon-wrap" style="--icon-color:#14b8a6"><svg width="28" height="28" viewBox="0 0 24 24"
+              fill="none">
+              <path d="M12 1a3 3 0 00-3 3v8a3 3 0 006 0V4a3 3 0 00-3-3z" stroke="currentColor" stroke-width="2" />
+              <path d="M19 10v2a7 7 0 01-14 0v-2M12 19v4M8 23h8" stroke="currentColor" stroke-width="2" />
+            </svg></div>
+          <h3>Voice Accessibility</h3>
+          <p>Text-to-Speech reads notes aloud. Speech-to-Text lets you ask questions by voice. Designed for low-end
+            devices too.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SUBJECTS -->
+  <section class="subjects" id="subjects">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">Real Syllabus</div>
+        <h2 class="section-title">Subjects & Chapters<br /><span class="gradient-text">100% Curriculum-Aligned</span>
+        </h2>
+        <p class="section-subtitle">Class 9–12 & First-Year Engineering. Structured as Chapter → Topic → Subtopic, just
+          like your textbook.</p>
+      </div>
+      <div class="subjects-tabs" id="subjectTabs">
+        <button class="tab-btn active" data-subject="physics">⚛️ Physics</button>
+        <button class="tab-btn" data-subject="math">📐 Mathematics</button>
+        <button class="tab-btn" data-subject="chemistry">🧪 Chemistry</button>
+        <button class="tab-btn" data-subject="cs">💻 Computer Science</button>
+        <button class="tab-btn" data-subject="biology">🧬 Biology</button>
+      </div>
+      <div class="subjects-content" id="subjectsContent"></div>
+    </div>
+  </section>
+
+  <!-- NOTES PREVIEW -->
+  <section class="notes-preview" id="notes">
+    <div class="container">
+      <div class="notes-layout">
+        <div class="notes-info">
+          <div class="section-tag">Notes Module</div>
+          <h2 class="section-title">Exam-Ready Notes,<br /><span class="gradient-text">Generated by AI</span></h2>
+          <p class="section-subtitle">Real academic content — formula boxes, definitions, examples, and bullet points
+            structured for maximum retention.</p>
+          <ul class="notes-features-list">
+            <li><span>✅</span> Download as PDF</li>
+            <li><span>✅</span> Upload your own notes</li>
+            <li><span>✅</span> Highlight & annotate</li>
+            <li><span>✅</span> AI summary of any chapter</li>
+            <li><span>✅</span> Text-to-Speech reading</li>
+          </ul>
+          <a href="#quiz-demo" class="btn-primary" style="display:inline-flex;gap:0.5rem;margin-top:1.5rem;">Try It Now
+            →</a>
+        </div>
+        <div class="notes-card-wrap">
+          <div class="notes-card">
+            <div class="notes-card-header">
+              <div class="notes-dot red"></div>
+              <div class="notes-dot yellow"></div>
+              <div class="notes-dot green"></div>
+              <span class="notes-title-bar">Class 11 Physics – Laws of Motion</span>
+            </div>
+            <div class="notes-card-body">
+              <div class="note-section">
+                <h4>📖 Definition</h4>
+                <p><strong>Newton's First Law</strong> – An object continues to remain at rest or in uniform motion
+                  unless an external net force acts on it. This property is called <em>Inertia</em>.</p>
+              </div>
+              <div class="note-section formula-box">
+                <h4>🔢 Key Formulae</h4>
+                <div class="formula">F = ma</div>
+                <div class="formula">p = mv</div>
+                <div class="formula">F · Δt = Δp &nbsp;(Impulse)</div>
+              </div>
+              <div class="note-section">
+                <h4>💡 Example</h4>
+                <p>A cricket ball (0.5 kg) at 30 m/s → p = 0.5 × 30 = <strong>15 kg·m/s</strong></p>
+              </div>
+              <div class="note-badge">🎯 Exam Tip: Always check direction in momentum problems!</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LIVE QUIZ -->
+  <section class="quiz-section" id="quiz-demo">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">Live Demo</div>
+        <h2 class="section-title">Take a Real Quiz<br /><span class="gradient-text">Right Here, Right Now</span></h2>
+        <p class="section-subtitle">Physics – Laws of Motion | Class 11 | 5 Questions | Timed</p>
+      </div>
+      <div class="quiz-wrapper" id="quizWrapper">
+        <div class="quiz-start-screen" id="quizStart">
+          <div class="quiz-meta">
+            <div class="quiz-meta-item"><span>📚</span><strong>Subject:</strong> Physics</div>
+            <div class="quiz-meta-item"><span>📖</span><strong>Chapter:</strong> Laws of Motion</div>
+            <div class="quiz-meta-item"><span>⏱</span><strong>Duration:</strong> 5 Minutes</div>
+            <div class="quiz-meta-item"><span>🎯</span><strong>Questions:</strong> 5 MCQs</div>
+            <div class="quiz-meta-item"><span>📈</span><strong>Level:</strong> Mixed (Easy–Hard)</div>
+          </div>
+          <button class="btn-cta quiz-start-btn" id="startQuizBtn"><svg width="20" height="20" viewBox="0 0 24 24"
+              fill="none">
+              <path d="M5 3l14 9-14 9V3z" fill="currentColor" />
+            </svg>Start Quiz</button>
+        </div>
+        <div class="quiz-game-screen hidden" id="quizGame">
+          <div class="quiz-header-bar">
+            <div class="q-progress-wrap">
+              <span class="q-counter" id="qCounter">Question 1/5</span>
+              <div class="q-progress-bar">
+                <div class="q-progress-fill" id="qProgressFill"></div>
+              </div>
+            </div>
+            <div class="q-timer" id="qTimer">⏱ 5:00</div>
+          </div>
+          <div class="q-box" id="qBox"></div>
+          <div class="q-options" id="qOptions"></div>
+          <div class="q-feedback hidden" id="qFeedback"></div>
+          <button class="btn-primary quiz-next-btn hidden" id="nextBtn">Next Question →</button>
+        </div>
+        <div class="quiz-result-screen hidden" id="quizResult"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ANALYTICS -->
+  <section class="analytics" id="analytics">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">Performance Intelligence</div>
+        <h2 class="section-title">Know Exactly Where<br /><span class="gradient-text">You Stand</span></h2>
+        <p class="section-subtitle">AI-powered analytics that identify weak spots and give actionable improvement
+          suggestions.</p>
+      </div>
+      <div class="analytics-layout">
+        <div class="analytics-dashboard">
+          <div class="analytics-card score-overview">
+            <h4>📊 Overall Performance</h4>
+            <div class="score-ring-wrap">
+              <svg class="score-ring" viewBox="0 0 120 120">
+                <circle cx="60" cy="60" r="50" fill="none" stroke="#1e1b4b" stroke-width="12" />
+                <circle id="scoreCircle" cx="60" cy="60" r="50" fill="none" stroke="url(#ringGrad)" stroke-width="12"
+                  stroke-dasharray="314" stroke-dashoffset="314" stroke-linecap="round" transform="rotate(-90 60 60)" />
+                <defs>
+                  <linearGradient id="ringGrad" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#6366f1" />
+                    <stop offset="100%" stop-color="#8b5cf6" />
+                  </linearGradient>
+                </defs>
+              </svg>
+              <div class="score-ring-text"><span class="ring-score">74%</span><span class="ring-label">Avg Score</span>
+              </div>
+            </div>
+          </div>
+          <div class="analytics-card topic-bars">
+            <h4>📚 Topic-wise Scores</h4>
+            <div class="topic-bar-list">
+              <div class="topic-bar-item"><span class="topic-name">Newton's Laws</span>
+                <div class="bar-track">
+                  <div class="bar-fill" style="width:85%;--c:#10b981;"></div>
+                </div><span class="bar-pct">85%</span>
+              </div>
+              <div class="topic-bar-item"><span class="topic-name">Numericals</span>
+                <div class="bar-track">
+                  <div class="bar-fill" style="width:42%;--c:#ef4444;"></div>
+                </div><span class="bar-pct">42%</span>
+              </div>
+              <div class="topic-bar-item"><span class="topic-name">Friction</span>
+                <div class="bar-track">
+                  <div class="bar-fill" style="width:70%;--c:#f59e0b;"></div>
+                </div><span class="bar-pct">70%</span>
+              </div>
+              <div class="topic-bar-item"><span class="topic-name">Momentum</span>
+                <div class="bar-track">
+                  <div class="bar-fill" style="width:60%;--c:#f59e0b;"></div>
+                </div><span class="bar-pct">60%</span>
+              </div>
+              <div class="topic-bar-item"><span class="topic-name">Circular Motion</span>
+                <div class="bar-track">
+                  <div class="bar-fill" style="width:90%;--c:#10b981;"></div>
+                </div><span class="bar-pct">90%</span>
+              </div>
+            </div>
+          </div>
+          <div class="analytics-card ai-suggestion">
+            <h4>🤖 AI Study Coach</h4>
+            <div class="suggestion-bubble"><strong>⚠️ Weak Area:</strong> <em>Numerical Problems</em><br /><span>You
+                scored 42% here. Spend 45 min today on <strong>F=ma problems</strong>.</span></div>
+            <div class="suggestion-bubble good"><strong>✅ Strength:</strong> <em>Conceptual MCQs</em><br /><span>You're
+                scoring 90%+. Keep it up!</span></div>
+            <div class="study-plan-mini"><strong>📅 Today's Goal:</strong>
+              <ul>
+                <li>Revise: Momentum & Impulse (30 min)</li>
+                <li>Solve: 10 Numericals from NCERT Ex. 5.1</li>
+                <li>Quiz: Laws of Motion – Medium Level</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LANGUAGES -->
+  <section class="languages" id="languages">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">Multilingual AI</div>
+        <h2 class="section-title">Your Language,<br /><span class="gradient-text">Your Learning</span></h2>
+        <p class="section-subtitle">AI explains any concept in the language your brain thinks in — removing the #1
+          barrier for Indian students.</p>
+      </div>
+      <div class="lang-switcher-demo">
+        <div class="lang-tabs">
+          <button class="lang-tab active" data-lang="en">🇬🇧 English</button>
+          <button class="lang-tab" data-lang="hi">🇮🇳 Hindi</button>
+          <button class="lang-tab" data-lang="te">🌸 Telugu</button>
+          <button class="lang-tab" data-lang="ta">🌺 Tamil</button>
+        </div>
+        <div class="lang-content-box" id="langContentBox"></div>
+      </div>
+      <div class="lang-cards">
+        <div class="lang-card">
+          <div class="lang-flag">🇬🇧</div>
+          <h3>English</h3>
+          <p>All subjects explained with clear, simple language — optimized for Indian board exams.</p>
+        </div>
+        <div class="lang-card">
+          <div class="lang-flag">🇮🇳</div>
+          <h3>Hindi</h3>
+          <p>Complete syllabus in Hindi medium — supporting 530M+ Hindi-speaking students across India.</p>
+        </div>
+        <div class="lang-card">
+          <div class="lang-flag">🌸</div>
+          <h3>Telugu</h3>
+          <p>Andhra Pradesh & Telangana syllabus aligned, explained in natural Telugu for easy grasping.</p>
+        </div>
+        <div class="lang-card">
+          <div class="lang-flag">🌺</div>
+          <h3>Tamil</h3>
+          <p>Tamil Nadu state board + CBSE content in Tamil, making quality education truly accessible.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STUDY PLAN -->
+  <section class="study-plan-section" id="study-plan">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">AI Study Plan</div>
+        <h2 class="section-title">Your 7-Day Personalized<br /><span class="gradient-text">Learning Roadmap</span></h2>
+        <p class="section-subtitle">Generated automatically from your quiz performance. No manual planning needed.</p>
+      </div>
+      <div class="plan-grid">
+        <div class="plan-day active-day">
+          <div class="day-label">Day 1 <span class="day-badge">Today</span></div>
+          <div class="plan-subject">⚛️ Physics</div>
+          <div class="plan-topic">Newton's Laws — Conceptual Review</div>
+          <div class="plan-duration">⏱ 45 min</div>
+          <div class="plan-action">📝 Read Notes + Mini Quiz</div>
+        </div>
+        <div class="plan-day">
+          <div class="day-label">Day 2</div>
+          <div class="plan-subject">⚛️ Physics</div>
+          <div class="plan-topic">Numericals — F=ma Problems</div>
+          <div class="plan-duration">⏱ 60 min</div>
+          <div class="plan-action">🔢 Solve 15 Problems</div>
+        </div>
+        <div class="plan-day">
+          <div class="day-label">Day 3</div>
+          <div class="plan-subject">📐 Maths</div>
+          <div class="plan-topic">Trigonometry — Identities</div>
+          <div class="plan-duration">⏱ 45 min</div>
+          <div class="plan-action">📝 Notes + Formulas</div>
+        </div>
+        <div class="plan-day">
+          <div class="day-label">Day 4</div>
+          <div class="plan-subject">🔁 Revision</div>
+          <div class="plan-topic">Physics Chapter 1 & 2</div>
+          <div class="plan-duration">⏱ 60 min</div>
+          <div class="plan-action">🧪 Full Chapter Quiz</div>
+        </div>
+        <div class="plan-day">
+          <div class="day-label">Day 5</div>
+          <div class="plan-subject">🧪 Chemistry</div>
+          <div class="plan-topic">Periodic Table — Trends</div>
+          <div class="plan-duration">⏱ 45 min</div>
+          <div class="plan-action">📝 Notes + Flashcards</div>
+        </div>
+        <div class="plan-day">
+          <div class="day-label">Day 6</div>
+          <div class="plan-subject">💻 CS</div>
+          <div class="plan-topic">Python — Functions</div>
+          <div class="plan-duration">⏱ 60 min</div>
+          <div class="plan-action">💻 Code + Debug</div>
+        </div>
+        <div class="plan-day plan-day--test">
+          <div class="day-label">Day 7 <span class="day-badge test-badge">Test Day</span></div>
+          <div class="plan-subject">🏆 Full Test</div>
+          <div class="plan-topic">All Week Topics — Mock Exam</div>
+          <div class="plan-duration">⏱ 90 min</div>
+          <div class="plan-action">🎯 Full Assessment</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TEACHER VIEW -->
+  <section class="teacher" id="teacher">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">For Educators</div>
+        <h2 class="section-title">Teacher Dashboard<br /><span class="gradient-text">At a Glance</span></h2>
+        <p class="section-subtitle">Identify weak students, track topic-wise performance, and deliver targeted
+          interventions.</p>
+      </div>
+      <div class="teacher-dashboard">
+        <div class="teacher-sidebar">
+          <div class="teacher-profile">
+            <div class="teacher-avatar">👨‍🏫</div>
+            <div>
+              <div class="teacher-name">Mr. Ravi Kumar</div>
+              <div class="teacher-sub">Class 11 – Physics</div>
+            </div>
+          </div>
+          <nav class="teacher-nav">
+            <a class="t-nav-item active" href="#">📊 Dashboard</a>
+            <a class="t-nav-item" href="#">👥 Students</a>
+            <a class="t-nav-item" href="#">📝 Tests</a>
+            <a class="t-nav-item" href="#">📈 Reports</a>
+          </nav>
+        </div>
+        <div class="teacher-main">
+          <div class="teacher-stats-row">
+            <div class="t-stat-card"><span class="t-stat-num">32</span><span class="t-stat-label">Total Students</span>
+            </div>
+            <div class="t-stat-card"><span class="t-stat-num">68%</span><span class="t-stat-label">Class Average</span>
+            </div>
+            <div class="t-stat-card t-stat-red"><span class="t-stat-num">8</span><span class="t-stat-label">Need
+                Attention</span></div>
+            <div class="t-stat-card t-stat-green"><span class="t-stat-num">12</span><span class="t-stat-label">Top
+                Performers</span></div>
+          </div>
+          <div class="t-table-wrap">
+            <h4>Student Performance Overview</h4>
+            <table class="t-table">
+              <thead>
+                <tr>
+                  <th>Student</th>
+                  <th>Last Quiz</th>
+                  <th>Avg Score</th>
+                  <th>Weak Topic</th>
+                  <th>Status</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Arjun S.</td>
+                  <td>Laws of Motion</td>
+                  <td>82%</td>
+                  <td>Numericals</td>
+                  <td><span class="t-badge good">On Track</span></td>
+                </tr>
+                <tr>
+                  <td>Priya R.</td>
+                  <td>Friction</td>
+                  <td>91%</td>
+                  <td>None</td>
+                  <td><span class="t-badge great">Excellent</span></td>
+                </tr>
+                <tr>
+                  <td>Rahul K.</td>
+                  <td>Momentum</td>
+                  <td>44%</td>
+                  <td>All Numericals</td>
+                  <td><span class="t-badge warn">Needs Help</span></td>
+                </tr>
+                <tr>
+                  <td>Sneha M.</td>
+                  <td>Newton's Laws</td>
+                  <td>76%</td>
+                  <td>3rd Law Apps</td>
+                  <td><span class="t-badge good">On Track</span></td>
+                </tr>
+                <tr>
+                  <td>Kiran P.</td>
+                  <td>Circular Motion</td>
+                  <td>38%</td>
+                  <td>Concepts</td>
+                  <td><span class="t-badge warn">Needs Help</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials" id="testimonials">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">Student Stories</div>
+        <h2 class="section-title">Real Students,<br /><span class="gradient-text">Real Results</span></h2>
+      </div>
+      <div class="testimonials-grid">
+        <div class="testimonial-card">
+          <div class="testi-stars">★★★★★</div>
+          <p>"I always struggled with Physics numericals. EduBridge AI explained F=ma in Telugu and now I score 90+!"
+          </p>
+          <div class="testi-author">
+            <div class="testi-avatar" style="background:linear-gradient(135deg,#6366f1,#8b5cf6);">A</div>
+            <div><strong>Aarav Sharma</strong><span>Class 11 | Hyderabad</span></div>
+          </div>
+        </div>
+        <div class="testimonial-card featured-testi">
+          <div class="testi-stars">★★★★★</div>
+          <p>"The AI study plan changed everything. I went from 52% to 84% in my next exam after following the
+            personalized plan. Incredible!"</p>
+          <div class="testi-author">
+            <div class="testi-avatar" style="background:linear-gradient(135deg,#ec4899,#f43f5e);">P</div>
+            <div><strong>Priya Reddy</strong><span>Class 12 | Chennai</span></div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testi-stars">★★★★★</div>
+          <p>"As a teacher, the dashboard shows me which students are struggling in real time. I can help them before
+            the exam!"</p>
+          <div class="testi-author">
+            <div class="testi-avatar" style="background:linear-gradient(135deg,#10b981,#059669);">R</div>
+            <div><strong>Mr. Ramesh T.</strong><span>Physics Teacher | Pune</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FUTURE SCOPE -->
+  <section class="future" id="future">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">Roadmap</div>
+        <h2 class="section-title">What's Coming<br /><span class="gradient-text">Next</span></h2>
+      </div>
+      <div class="future-grid">
+        <div class="future-card"><span class="future-icon">📡</span>
+          <h4>Offline Access</h4>
+          <p>Download notes & quizzes for areas with no internet.</p>
+        </div>
+        <div class="future-card"><span class="future-icon">🏛</span>
+          <h4>Govt. Syllabus Integration</h4>
+          <p>Direct alignment with CBSE, ICSE, State Boards, IIT-JEE & NEET.</p>
+        </div>
+        <div class="future-card"><span class="future-icon">🎓</span>
+          <h4>Full Teacher Dashboards</h4>
+          <p>Assignment creation, analytics, parent notifications, and automated reports.</p>
+        </div>
+        <div class="future-card"><span class="future-icon">🗺</span>
+          <h4>Career Guidance & Skill Mapping</h4>
+          <p>AI maps your strengths to career paths — Engineering, Medicine, Management.</p>
+        </div>
+        <div class="future-card"><span class="future-icon">🤝</span>
+          <h4>Peer-to-Peer Learning</h4>
+          <p>Study groups, doubt rooms, and collaborative notes with verified peers.</p>
+        </div>
+        <div class="future-card"><span class="future-icon">📱</span>
+          <h4>Mobile App (Android & iOS)</h4>
+          <p>Full-featured mobile app with push reminders and gamification.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-section">
+    <div class="cta-bg">
+      <div class="cta-orb cta-orb-1"></div>
+      <div class="cta-orb cta-orb-2"></div>
+    </div>
+    <div class="container cta-content">
+      <h2>Ready to Bridge the<br /><span class="gradient-text">Education Gap?</span></h2>
+      <p>Join thousands of Indian students learning smarter with AI.<br />No credit card needed. Start free today.</p>
+      <div class="cta-actions">
+        <a href="#quiz-demo" class="btn-cta btn-cta-large">🚀 Start Learning Free</a>
+        <a href="#features" class="btn-ghost-large">See All Features →</a>
+      </div>
+      <div class="cta-trust"><span>✅ Free for students</span><span>✅ No registration for demo</span><span>✅ Real
+          syllabus content</span></div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="nav-logo">
+            <div class="logo-icon"><svg viewBox="0 0 40 40" fill="none">
+                <circle cx="20" cy="20" r="20" fill="url(#lg2)" />
+                <path d="M10 25L20 13L30 25" stroke="white" stroke-width="2.5" stroke-linecap="round"
+                  stroke-linejoin="round" />
+                <path d="M14 22L20 17L26 22" stroke="white" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round" opacity="0.7" />
+                <defs>
+                  <linearGradient id="lg2" x1="0" y1="0" x2="40" y2="40">
+                    <stop offset="0%" stop-color="#6366f1" />
+                    <stop offset="100%" stop-color="#8b5cf6" />
+                  </linearGradient>
+                </defs>
+              </svg></div>
+            <span class="logo-text">EduBridge <span class="logo-ai">AI</span></span>
+          </div>
+          <p>Inclusive AI-powered education for every Indian student. Breaking language and access barriers, one lesson
+            at a time.</p>
+        </div>
+        <div class="footer-links-group">
+          <h5>Platform</h5><a href="#features">Features</a><a href="#subjects">Subjects</a><a href="#quiz-demo">Live
+            Quiz</a><a href="#analytics">Analytics</a>
+        </div>
+        <div class="footer-links-group">
+          <h5>Subjects</h5><a href="#">Physics (Class 11-12)</a><a href="#">Mathematics</a><a href="#">Chemistry</a><a
+            href="#">Computer Science</a>
+        </div>
+        <div class="footer-links-group">
+          <h5>Languages</h5><a href="#">English Medium</a><a href="#">Hindi Medium</a><a href="#">Telugu Medium</a><a
+            href="#">Tamil Medium</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 EduBridge AI. Built for India's 250M+ students. 🇮🇳</p>
+        <div class="footer-badges"><span>🏆 Hackathon 2025</span><span>🤖 AI-Powered</span><span>🎓 EdTech
+            Innovation</span></div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ═══ NOTES MODAL ═══ -->
+  <div class="notes-modal-overlay" id="notesOverlay" aria-modal="true" role="dialog" aria-label="Chapter Notes">
+    <div class="notes-modal" id="notesModal">
+      <div class="nm-header">
+        <div class="nm-breadcrumb" id="nmBreadcrumb">Physics → Laws of Motion</div>
+        <div class="nm-actions">
+          <button class="nm-btn" id="nmTtsBtn" title="Read aloud">🔊 Read</button>
+          <button class="nm-btn nm-btn-dl" id="nmDownloadBtn" title="Download PDF">⬇ Download</button>
+          <button class="nm-close" id="nmClose" aria-label="Close notes">✕</button>
+        </div>
+      </div>
+      <div class="nm-loading hidden" id="nmLoading">
+        <div class="nm-spinner"></div>
+        <p id="nmLoadingText">Opening Notes for <span id="nmTopicSpan"></span>…</p>
+      </div>
+      <div class="nm-body" id="nmBody"></div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+
+</html>
